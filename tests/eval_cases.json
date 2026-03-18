@@ -1,0 +1,18 @@
+{
+    "eval_set_id": "research_suite_01",
+    "eval_cases": [
+        {
+            "eval_id": "check_weather_logic",
+            "user_content": "What is the weather in Tokyo?",
+            "expected_tool_calls": [
+                {
+                    "tool_name": "get_weather",
+                    "args": {
+                        "location": "Tokyo"
+                    }
+                }
+            ],
+            "expected_final_response": "The weather in Tokyo is sunny."
+        }
+    ]
+}

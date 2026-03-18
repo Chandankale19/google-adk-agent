@@ -1,0 +1,12 @@
+{
+    "protocol_version": "2026.1",
+    "name": "ResearchWriter-Prod",
+    "description": "An agent that researches topics and writes blog posts.",
+    "capabilities": [
+        "web_search",
+        "structured_writing"
+    ],
+    "endpoints": {
+        "v1": "/api/v1/agent"
+    }
+}

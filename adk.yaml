@@ -1,0 +1,31 @@
+# Google ADK Project Manifest
+version: "1.0"
+name: "google-adk-project"
+
+# Configuration for the Python runtime
+runtime:
+  type: "python"
+  python_version: "3.12"
+  # This tells ADK to look inside 'src' for your package
+  path: "src"
+  # The path to your primary orchestrator agent
+  entry_point: "google_adk_project.agents.host_agent:host_agent"
+
+# Default settings for the LLM
+agent_defaults:
+  model: "gemini-3-flash"
+  temperature: 0.1 # Low temp is better for structured multi-agent workflows
+  max_output_tokens: 4096
+
+# Environment Variable Mapping (Optional but recommended)
+# This ensures ADK knows which env vars to pass to the agents
+env_vars:
+  - GOOGLE_API_KEY
+  - TAVILY_API_KEY
+  - DATABASE_URL
+
+# Development Server Settings
+dev_server:
+  port: 8000
+  watch_paths:
+    - "src/google_adk_project"
